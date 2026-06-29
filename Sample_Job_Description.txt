@@ -1,0 +1,23 @@
+Senior Full Stack Engineer (Python & React)
+TechCorp Solutions (Hybrid / Remote Option)
+
+Role Summary:
+We are seeking an experienced Senior Full Stack Engineer to lead the design and development of our cloud-native telemetry platform. In this role, you will build robust APIs and rich user interfaces that allow our enterprise clients to monitor their system health in real-time. You will work closely with product managers and junior developers to shape the technology stack, improve performance, and maintain automated deployments.
+
+Technical Requirements:
+- 5+ years of experience in full-stack software development.
+- Deep expertise in backend development using Python (specifically FastAPI, Django, or Flask).
+- Advanced knowledge of frontend libraries, particularly React and TypeScript.
+- Strong knowledge of databases, including query tuning and indexing in PostgreSQL and Redis.
+- Proven experience containerizing applications with Docker and deploying to AWS.
+- Familiarity with CI/CD practices (GitHub Actions, Jenkins, or GitLab CI).
+
+Preferred Qualifications:
+- AWS Certified Solutions Architect designation.
+- Experience with real-time web services (WebSockets, gRPC).
+- Experience leading agile teams or scrum processes.
+
+Key Competencies & Soft Skills:
+- Problem Solving: Ability to debug complex production issues.
+- Team Collaboration: Eager to mentor junior engineers and conduct thoughtful code reviews.
+- Communication: Able to explain technical designs to non-technical stakeholders.
